@@ -15,8 +15,8 @@ const Home = ({ language }: { language: number }) => {
     <>
       <HomeHeader language={language} />
       <HomeMiniInformation />
-      <HomeMisionVision />
       <HomeBlog language={language} />
+      <HomeMisionVision />
       <HomeCarousel />
       <HomeSponsors sponsors={sponsorsData.sponsors} />
     </>
