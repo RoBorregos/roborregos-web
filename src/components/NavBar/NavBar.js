@@ -1,8 +1,9 @@
 // @flow
-import React, { useState } from 'react'
+import React, { Fragment, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import logo from '../../images/white_logo.png'
 import sponsorLogo from '../../images/sponsors/LogoTec.png'
+import scrollToNews from '../../scripts/scrollToNews'
 
 type RouteType = {
   path: string,
@@ -27,6 +28,18 @@ const NavBar = ({ routes, language }: Props) => {
   const [open, setOpen] = useState(false)
   const { pathname } = useLocation()
   const isActive = (path: string) => (path === '/' ? pathname === '/' : pathname.startsWith(path))
+  const newsTo = { pathname: '/', state: { news: true } }
+  // On Home, animate in place; elsewhere let the link navigate and ScrollToTop jump there.
+  const onNewsClick = (event) => {
+    setOpen(false)
+    if (pathname === '/' && scrollToNews(true)) event.preventDefault()
+  }
+  const desktopClass = (active: boolean) => `border-b-2 pb-1 font-anton text-base uppercase tracking-wider transition duration-300 ${
+    active ? 'border-roboblue text-white' : 'border-transparent text-gray-300 hover:text-white'
+  }`
+  const mobileClass = (active: boolean) => `block py-3 font-anton text-lg uppercase tracking-wider ${
+    active ? 'text-bright' : 'text-gray-300'
+  }`
 
   return (
     <nav className="fixed top-0 z-50 w-screen bg-black/95 font-archivo backdrop-blur">
@@ -37,18 +50,23 @@ const NavBar = ({ routes, language }: Props) => {
 
         <ul className="hidden items-center gap-x-10 lg:flex">
           {routes.map((route) => (
-            <li key={route.path}>
-              <Link
-                to={route.path}
-                className={`border-b-2 pb-1 font-anton text-base uppercase tracking-wider transition duration-300 ${
-                  isActive(route.path)
-                    ? 'border-roboblue text-white'
-                    : 'border-transparent text-gray-300 hover:text-white'
-                }`}
-              >
-                {translations[route.legend][language]}
-              </Link>
-            </li>
+            <Fragment key={route.path}>
+              <li>
+                <Link
+                  to={route.path}
+                  className={desktopClass(isActive(route.path))}
+                >
+                  {translations[route.legend][language]}
+                </Link>
+              </li>
+              {route.path === '/' && (
+              <li>
+                <Link to={newsTo} onClick={onNewsClick} className={desktopClass(isActive('/blog'))}>
+                  Blogs
+                </Link>
+              </li>
+              )}
+            </Fragment>
           ))}
         </ul>
 
@@ -78,17 +96,24 @@ const NavBar = ({ routes, language }: Props) => {
       {open && (
         <ul className="flex flex-col border-t border-gray-800 bg-black px-6 pb-4 lg:hidden">
           {routes.map((route) => (
-            <li key={route.path}>
-              <Link
-                to={route.path}
-                onClick={() => setOpen(false)}
-                className={`block py-3 font-anton text-lg uppercase tracking-wider ${
-                  isActive(route.path) ? 'text-bright' : 'text-gray-300'
-                }`}
-              >
-                {translations[route.legend][language]}
-              </Link>
-            </li>
+            <Fragment key={route.path}>
+              <li>
+                <Link
+                  to={route.path}
+                  onClick={() => setOpen(false)}
+                  className={mobileClass(isActive(route.path))}
+                >
+                  {translations[route.legend][language]}
+                </Link>
+              </li>
+              {route.path === '/' && (
+              <li>
+                <Link to={newsTo} onClick={onNewsClick} className={mobileClass(isActive('/blog'))}>
+                  Blogs
+                </Link>
+              </li>
+              )}
+            </Fragment>
           ))}
         </ul>
       )}

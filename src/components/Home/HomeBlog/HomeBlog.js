@@ -10,7 +10,7 @@ const HomeBlog = ({ language }: { language: number }) => {
   if (posts.length === 0) return null
 
   return (
-    <section className="bg-gradient-to-b from-neutral-900 to-neutral-950 px-6 py-20">
+    <section id="news" className="bg-gradient-to-b from-neutral-900 to-neutral-950 px-6 py-20">
       <div className="mx-auto max-w-6xl">
         <h2 className="section-title mb-10">{language === 0 ? 'Noticias' : 'News'}</h2>
         <div className="grid gap-8 md:grid-cols-3">
