@@ -59,7 +59,7 @@ const NavBar = ({ routes, language }: Props) => {
                   {translations[route.legend][language]}
                 </Link>
               </li>
-              {route.path === '/' && (
+              {route.path === '/about' && (
               <li>
                 <Link to={newsTo} onClick={onNewsClick} className={desktopClass(isActive('/blog'))}>
                   Blogs
@@ -106,7 +106,7 @@ const NavBar = ({ routes, language }: Props) => {
                   {translations[route.legend][language]}
                 </Link>
               </li>
-              {route.path === '/' && (
+              {route.path === '/about' && (
               <li>
                 <Link to={newsTo} onClick={onNewsClick} className={mobileClass(isActive('/blog'))}>
                   Blogs
