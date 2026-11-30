@@ -16,13 +16,10 @@ import Footer from './components/Footer/Footer'
 import LanguageToggle from './components/Shared/LanguageToggle/LanguageToggle'
 import Blog from './components/Blog/Blog'
 import BlogPost from './components/Blog/BlogPost'
-import scrollToNews from './scripts/scrollToNews'
 
 const ScrollToTop = () => {
-  const { pathname, state } = useLocation()
+  const { pathname } = useLocation()
   useEffect(() => {
-    // The navbar's Blogs link sets `state.news` to land on Home's news section.
-    if (state && state.news && scrollToNews(false)) return
     window.scrollTo(0, 0)
   }, [pathname])
   return null
