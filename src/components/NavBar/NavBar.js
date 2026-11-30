@@ -3,7 +3,6 @@ import React, { Fragment, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import logo from '../../images/white_logo.png'
 import sponsorLogo from '../../images/sponsors/LogoTec.png'
-import scrollToNews from '../../scripts/scrollToNews'
 
 type RouteType = {
   path: string,
@@ -28,12 +27,6 @@ const NavBar = ({ routes, language }: Props) => {
   const [open, setOpen] = useState(false)
   const { pathname } = useLocation()
   const isActive = (path: string) => (path === '/' ? pathname === '/' : pathname.startsWith(path))
-  const newsTo = { pathname: '/', state: { news: true } }
-  // On Home, animate in place; elsewhere let the link navigate and ScrollToTop jump there.
-  const onNewsClick = (event) => {
-    setOpen(false)
-    if (pathname === '/' && scrollToNews(true)) event.preventDefault()
-  }
   const desktopClass = (active: boolean) => `border-b-2 pb-1 font-anton text-base uppercase tracking-wider transition duration-300 ${
     active ? 'border-roboblue text-white' : 'border-transparent text-gray-300 hover:text-white'
   }`
@@ -61,8 +54,8 @@ const NavBar = ({ routes, language }: Props) => {
               </li>
               {route.path === '/about' && (
               <li>
-                <Link to={newsTo} onClick={onNewsClick} className={desktopClass(isActive('/blog'))}>
-                  Blogs
+                <Link to="/blog" className={desktopClass(isActive('/blog'))}>
+                  Blog
                 </Link>
               </li>
               )}
@@ -108,8 +101,8 @@ const NavBar = ({ routes, language }: Props) => {
               </li>
               {route.path === '/about' && (
               <li>
-                <Link to={newsTo} onClick={onNewsClick} className={mobileClass(isActive('/blog'))}>
-                  Blogs
+                <Link to="/blog" onClick={() => setOpen(false)} className={mobileClass(isActive('/blog'))}>
+                  Blog
                 </Link>
               </li>
               )}

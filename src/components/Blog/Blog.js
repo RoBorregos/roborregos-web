@@ -9,7 +9,7 @@ const Blog = ({ language }: { language: number }) => {
   return (
     <section className="px-6 py-16">
       <div className="mx-auto max-w-6xl">
-        <h1 className="section-title mb-10">{language === 0 ? 'Noticias' : 'News'}</h1>
+        <h1 className="section-title mb-10">Blog</h1>
         {posts.length === 0 ? (
           <p className="text-gray-400">{language === 0 ? 'Próximamente.' : 'Coming soon.'}</p>
         ) : (
