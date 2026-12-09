@@ -1,0 +1,131 @@
+{
+  "title": {
+    "es": "RoBorregos imparte taller técnico de manufactura CNC a estudiantes del CBTIS 74",
+    "en": "RoBorregos teaches a technical CNC manufacturing workshop to CBTIS 74 students"
+  },
+  "category": { "es": "Taller CNC", "en": "CNC Workshop" },
+  "date": "2026-11-14",
+  "author": "Ana Karen Ramírez Juárez y Luis Enrique Pachuca Reyes",
+  "cover": "taller-cnc-2026/foto-grupal.jpg",
+  "coverAlt": {
+    "es": "Foto grupal de los estudiantes del CBTIS 74 e integrantes de RoBorregos en el laboratorio Innovaction Gym.",
+    "en": "Group photo of CBTIS 74 students and RoBorregos members at the Innovaction Gym lab."
+  },
+  "summary": {
+    "es": "El evento de responsabilidad social reunió a 30 alumnos de bachillerato técnico en el laboratorio Innovaction Gym del Tecnológico de Monterrey.",
+    "en": "The social responsibility event brought together 30 technical high school students at Tecnológico de Monterrey's Innovaction Gym lab."
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El evento de responsabilidad social “Taller de CNC y cortadora láser” reunió a 30 alumnos de nivel bachillerato técnico en las instalaciones del laboratorio Innovaction Gym del Tecnológico de Monterrey, donde los jóvenes resolvieron un reto real mediante el diseño 3D y la manufactura con maquinaria de corte láser a nivel industrial.",
+        "en": "The social responsibility event “CNC and Laser Cutter Workshop” brought together 30 technical high school students at Tecnológico de Monterrey's Innovaction Gym lab, where they solved a real-world challenge through 3D design and manufacturing with industrial-grade laser cutting machinery."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El sábado 14 de noviembre, organizado por el equipo de RoBorregos y dirigido por los ingenieros Hans Velarde y Luis Pachuca en colaboración con el CBTIS 74, se llevó a cabo un espacio práctico de aprendizaje técnico e inmersión universitaria para los participantes.",
+        "en": "On Saturday, November 14, the participants took part in a hands-on space for technical learning and university immersion, organized by the RoBorregos team and led by engineers Hans Velarde and Luis Pachuca in collaboration with CBTIS 74."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Durante el taller, el laboratorio fue el lugar en donde los estudiantes pusieron a prueba su ingenio, curiosidad y habilidades técnicas en el mundo de la ingeniería y la manufactura avanzada. El evento contó además con la presencia y el respaldo del director general del plantel, el Dr. Luis Carlos Enrique Pachuca Ortiz, quien acompañó a los estudiantes durante su visita al campus.",
+        "en": "During the workshop, the lab became the place where students put their ingenuity, curiosity and technical skills to the test in the world of engineering and advanced manufacturing. The event was also attended and supported by the school's principal, Dr. Luis Carlos Enrique Pachuca Ortiz, who accompanied the students during their visit to campus."
+      }
+    },
+    {
+      "type": "image",
+      "src": "taller-cnc-2026/foto-grupal.jpg",
+      "alt": {
+        "es": "Foto grupal de los estudiantes del CBTIS 74 e integrantes de RoBorregos en el laboratorio Innovaction Gym.",
+        "en": "Group photo of CBTIS 74 students and RoBorregos members at the Innovaction Gym lab."
+      }
+    },
+    {
+      "type": "heading",
+      "text": { "es": "Del diseño 3D a la manufactura real", "en": "From 3D design to real manufacturing" }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Para muchos de los participantes, el taller representó su primer acercamiento directo a procesos de manufactura a nivel industrial. A lo largo del evento, integrantes de RoBorregos —entre miembros del staff y especialistas del área de mecánica— brindaron acompañamiento personalizado, explicando el funcionamiento de los equipos y facilitando las herramientas necesarias, desde el uso del software Onshape para modelar el proyecto hasta las cortadoras láser del laboratorio.",
+        "en": "For many of the participants, the workshop was their first direct contact with industrial-level manufacturing processes. Throughout the event, RoBorregos members—staff and specialists from the mechanical area—provided one-on-one guidance, explaining how the equipment works and providing the tools they needed, from using Onshape software to model the project to the lab's laser cutters."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En primera instancia, los estudiantes trabajaron en el modelado 3D de un reto real, que consistió en el diseño de un panel de control eléctrico para una planta de procesos industriales, para posteriormente trasladar su creación a la manufactura.",
+        "en": "First, the students worked on the 3D model for a real-world challenge: designing an electrical control panel for an industrial process plant, which they then took into manufacturing."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una vez en el laboratorio, miembros del staff brindaron capacitaciones sobre la maquinaria a operar, donde se detalló la vestimenta de seguridad, procedimientos de calibrado, cargas y descargas del material, entre otras indicaciones. Con esta experiencia, los alumnos vivieron de primera mano cómo se opera, calibra y supervisa un proceso de manufactura de alta precisión.",
+        "en": "Once in the lab, staff members trained them on the machinery they would operate, covering safety gear, calibration procedures, and loading and unloading material, among other instructions. Through this experience, the students saw firsthand how a high-precision manufacturing process is operated, calibrated and supervised."
+      }
+    },
+    {
+      "type": "image",
+      "src": "taller-cnc-2026/corte-laser.jpg",
+      "alt": {
+        "es": "Participantes con vestimenta de seguridad observando el funcionamiento de la máquina cortadora láser.",
+        "en": "Participants in safety gear watching the laser cutter in operation."
+      }
+    },
+    {
+      "type": "heading",
+      "text": { "es": "Compromiso social y vocación por la ingeniería", "en": "Social commitment and a calling for engineering" }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La realización de este taller forma parte de las iniciativas de responsabilidad social de RoBorregos, cuyo propósito es acercar la ciencia, la tecnología y la ingeniería a estudiantes de educación media superior, brindándoles experiencias que les ayuden a descubrir sus intereses y orientar su futura elección de carrera profesional.",
+        "en": "This workshop is part of RoBorregos' social responsibility initiatives, which aim to bring science, technology and engineering closer to high school students, giving them experiences that help them discover their interests and guide their future career choices."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este tipo de iniciativas no solo transforman la visión de los estudiantes, sino que generan un impacto tangible y alineado con los Objetivos de Desarrollo Sostenible (ODS) de la ONU. Al capacitar a los jóvenes en el uso de software CAD y maquinaria industrial real, se impulsa directamente el ODS 4 (Educación de calidad, meta 4.4), reduciendo la brecha entre el aula y la industria al dotarlos de competencias técnicas altamente demandadas para su futuro empleo o emprendimiento. Asimismo, este evento tiene como fundamento el ODS 17 (Alianzas para lograr los objetivos, meta 17.17), demostrando que cuando el talento universitario, la infraestructura del Tecnológico de Monterrey y el compromiso de instituciones como el CBTIS 74 unen fuerzas, se multiplica el acceso a oportunidades tecnológicas de alto nivel.",
+        "en": "Initiatives like this don't just change how students see their future; they also create a tangible impact aligned with the UN Sustainable Development Goals (SDGs). Training young people to use CAD software and real industrial machinery directly advances SDG 4 (Quality Education, target 4.4), narrowing the gap between the classroom and industry by giving them technical skills in high demand for future employment or entrepreneurship. The event is also grounded in SDG 17 (Partnerships for the Goals, target 17.17), showing that when university talent, Tecnológico de Monterrey's infrastructure and the commitment of institutions like CBTIS 74 join forces, access to high-level technological opportunities multiplies."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Más allá del aprendizaje técnico sobre el uso de maquinaria CNC, el taller permitió a los alumnos del CBTIS 74 resolver problemas reales, familiarizarse con entornos de innovación y visualizar su potencial dentro de las áreas STEM.",
+        "en": "Beyond the technical lessons on CNC machinery, the workshop allowed CBTIS 74 students to solve real problems, become familiar with innovation environments and envision their potential in STEM fields."
+      }
+    },
+    {
+      "type": "quote",
+      "author": "Dr. Luis Carlos Enrique Pachuca Ortiz",
+      "role": { "es": "Director general del CBTIS 74", "en": "Principal of CBTIS 74" },
+      "text": {
+        "es": "Sin duda, este encuentro marcó una experiencia importante para todos los participantes, impulsándolos a explorar el mundo de la fabricación y del desarrollo tecnológico, para que así puedan contar con una formación propia de un entorno industrial real.",
+        "en": "Without a doubt, this gathering was an important experience for all the participants, encouraging them to explore the world of fabrication and technological development so they can gain training rooted in a real industrial environment."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Para RoBorregos, compartir el conocimiento y abrir las puertas de sus espacios de trabajo reafirma su misión y visión de construir comunidad para así motivar a las próximas generaciones a adentrarse al mundo de la ingeniería.",
+        "en": "For RoBorregos, sharing knowledge and opening the doors of its workspaces reaffirms its mission and vision of building community to inspire the next generations to step into the world of engineering."
+      }
+    },
+    {
+      "type": "image",
+      "src": "taller-cnc-2026/area-maquinados.jpg",
+      "alt": {
+        "es": "Integrantes de RoBorregos y directivos en el área de maquinados del laboratorio.",
+        "en": "RoBorregos members and school administrators in the lab's machining area."
+      }
+    }
+  ]
+}

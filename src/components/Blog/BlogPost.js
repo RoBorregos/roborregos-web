@@ -146,6 +146,8 @@ const BlogPost = ({ slug, language }: Props) => {
 
   const title = localize(post.title, language)
   document.title = `RoBorregos | ${title}`
+  // A post may place its cover photo inside the body instead of above it; don't show it twice.
+  const coverInBody = (post.content || []).some((b) => b.type === 'image' && b.src === post.cover)
 
   return (
     <article className="mx-auto max-w-3xl px-6 py-12">
@@ -160,7 +162,7 @@ const BlogPost = ({ slug, language }: Props) => {
         <time dateTime={post.date}>{formatDate(post.date, language)}</time>
         {post.author ? ` · ${post.author}` : ''}
       </p>
-      {post.cover ? (
+      {post.cover && !coverInBody ? (
         <img
           src={resolveImage(post.cover)}
           onError={onImageError}
