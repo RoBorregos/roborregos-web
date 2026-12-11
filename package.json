@@ -5,6 +5,7 @@
   "private": true,
   "dependencies": {
     "@babel/core": "^7.10.5",
+    "@supabase/supabase-js": "^2.120.0",
     "@testing-library/user-event": "^7.2.1",
     "@types/react-vertical-timeline-component": "^3.0.0",
     "babel-preset-react": "^6.24.1",

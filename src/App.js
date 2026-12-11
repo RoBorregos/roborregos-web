@@ -16,6 +16,7 @@ import Footer from './components/Footer/Footer'
 import LanguageToggle from './components/Shared/LanguageToggle/LanguageToggle'
 import Blog from './components/Blog/Blog'
 import BlogPost from './components/Blog/BlogPost'
+import Admin from './components/Admin/Admin'
 
 const ScrollToTop = () => {
   const { pathname } = useLocation()
@@ -73,6 +74,8 @@ const App = () => {
             <Route path="/support-us" component={() => <SupportUs language={language} />} />
             <Route path="/blog/:slug" render={({ match }) => <BlogPost slug={match.params.slug} language={language} />} />
             <Route path="/blog" component={() => <Blog language={language} />} />
+            {/* render, not component: the editor must keep its state when the language toggles */}
+            <Route path="/admin" render={() => <Admin />} />
             <Route component={Home} />
           </Switch>
         </main>
