@@ -2,7 +2,7 @@
 import React, { useLayoutEffect } from 'react'
 import { Link } from 'react-router-dom'
 import {
-  getPost, localize, resolveImage, formatDate, onImageError, type Block,
+  usePosts, localize, resolveImage, formatDate, onImageError, type Block, type Post,
 } from './blogPosts'
 
 type Props = {
@@ -121,37 +121,17 @@ const useInstantScrollTop = (slug: string) => {
   }, [slug])
 }
 
-const BlogPost = ({ slug, language }: Props) => {
-  useInstantScrollTop(slug)
-  const post = getPost(slug)
-  const back = (
-    <Link to="/" className="text-sm text-gray-400 transition duration-300 hover:text-bright">
-      <i className="fas fa-arrow-left mr-2" />
-      {language === 0 ? 'Volver al inicio' : 'Back to home'}
-    </Link>
-  )
-
-  if (!post) {
-    document.title = 'RoBorregos | Blog'
-    return (
-      <section className="mx-auto max-w-3xl px-6 py-24 text-center">
-        <h1 className="section-title mb-6">404</h1>
-        <p className="mb-8 text-gray-300">
-          {language === 0 ? 'No encontramos esta publicación.' : "We couldn't find this post."}
-        </p>
-        {back}
-      </section>
-    )
-  }
-
+// The post itself, without fetching. The admin panel reuses it as the live preview.
+export const PostArticle = ({ post, language, header }: {
+  post: Post, language: number, header?: React$Node,
+}) => {
   const title = localize(post.title, language)
-  document.title = `RoBorregos | ${title}`
   // A post may place its cover photo inside the body instead of above it; don't show it twice.
   const coverInBody = (post.content || []).some((b) => b.type === 'image' && b.src === post.cover)
 
   return (
     <article className="mx-auto max-w-3xl px-6 py-12">
-      {back}
+      {header}
       {post.category ? (
         <p className="mt-6 font-anton text-sm uppercase tracking-widest text-bright">
           {localize(post.category, language)}
@@ -175,6 +155,43 @@ const BlogPost = ({ slug, language }: Props) => {
       </div>
     </article>
   )
+}
+
+const BlogPost = ({ slug, language }: Props) => {
+  useInstantScrollTop(slug)
+  const { posts, loading } = usePosts()
+  const post = posts.find((p) => p.slug === slug)
+  const back = (
+    <Link to="/" className="text-sm text-gray-400 transition duration-300 hover:text-bright">
+      <i className="fas fa-arrow-left mr-2" />
+      {language === 0 ? 'Volver al inicio' : 'Back to home'}
+    </Link>
+  )
+
+  if (!post && loading) {
+    document.title = 'RoBorregos | Blog'
+    return (
+      <section className="mx-auto max-w-3xl px-6 py-24 text-center text-gray-400">
+        {language === 0 ? 'Cargando…' : 'Loading…'}
+      </section>
+    )
+  }
+
+  if (!post) {
+    document.title = 'RoBorregos | Blog'
+    return (
+      <section className="mx-auto max-w-3xl px-6 py-24 text-center">
+        <h1 className="section-title mb-6">404</h1>
+        <p className="mb-8 text-gray-300">
+          {language === 0 ? 'No encontramos esta publicación.' : "We couldn't find this post."}
+        </p>
+        {back}
+      </section>
+    )
+  }
+
+  document.title = `RoBorregos | ${localize(post.title, language)}`
+  return <PostArticle post={post} language={language} header={back} />
 }
 
 export default BlogPost

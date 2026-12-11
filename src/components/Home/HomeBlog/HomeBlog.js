@@ -2,11 +2,12 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import BlogCard from '../../Blog/BlogCard'
-import { posts } from '../../Blog/blogPosts'
+import { usePosts } from '../../Blog/blogPosts'
 
 const LATEST = 3
 
 const HomeBlog = ({ language }: { language: number }) => {
+  const { posts } = usePosts()
   if (posts.length === 0) return null
 
   return (
