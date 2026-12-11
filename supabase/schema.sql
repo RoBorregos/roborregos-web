@@ -150,6 +150,6 @@ create policy "admins borran fotos" on storage.objects
 -- ---------------------------------------------------------------- primeros admins
 
 insert into public.admins (email) values
-  ('a00841469@tec.mx')
-  -- TODO: agregar el correo de quien asignó la tarea
+  ('a00841469@tec.mx'),  -- Juan Gastelum
+  ('a01255674@tec.mx')   -- Luis Rosales
 on conflict (email) do nothing;
