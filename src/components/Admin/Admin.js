@@ -8,7 +8,7 @@ import { TextField } from './fields'
 const Shell = ({ children, email, onSignOut }: {
   children: React$Node, email?: string, onSignOut?: () => void,
 }) => (
-  <section className="px-6 py-12">
+  <section className="px-6 py-16">
     <div className="mx-auto max-w-7xl">
       <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
         <h1 className="section-title">Admin del blog</h1>
